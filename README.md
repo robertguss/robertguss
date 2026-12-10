@@ -26,6 +26,7 @@ A 12-tool suite of single-binary, agent-first (DX + AX) Rust tools for modern SQ
 - 📑 [sheetkeel](https://github.com/robertguss/sheetkeel) - Blazing-fast, single-binary Rust Excel (`.xlsx`/`.xls`/`.xlsb`/`.ods`) Swiss-army CLI: inspect workbooks, forward-fill merged cells (`--unmerge`), normalize headers, export to CSV/TSV/JSONL/Parquet/SQLite, pack formatted multi-tab `.xlsx`, and diff spreadsheets.
 
 ## 💻 Languages
+- 🌧️ [Rain](https://github.com/robertguss/rain) - Native, zero-GC systems programming language (`v0.8.0`, installable via `brew install robertguss/tap/rain`) combining Mutable Value Semantics and region-inferred memory safety (no lifetime annotations), deadlock-free Behavior-Oriented Concurrency with work-stealing M:N fibers, Wuffs/LUF compile-time bounds & overflow elimination backed by 37 kernel-checked Lean 4 theorems and dual TLA+ models, explicit capability effects, and built-in deterministic VOPR fault simulation — compiled by a zero-dependency C17 compiler with 0 bytes of repo build bloat.
 - 🦺 [Safe C](https://github.com/robertguss/safe-c) - Make C a practical, near-provably safe language for AI agents to write
 
 ## 🤖 AI, Agents & Skills
